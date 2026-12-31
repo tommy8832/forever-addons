@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Forever Finance: trading terminal and price helper for WoW Forever</title>
+<meta name="description" content="Forever Finance turns the WoW Forever auction house into a trading floor. Get the free price helper to fill in up to 90 days of price history.">
+<link rel="icon" href="img/forever-finance.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./"><span class="mark">&#9876;</span>Forever Add-ons</a>
+    <nav class="links">
+      <a class="on" href="forever-finance.html">Forever Finance</a>
+      <a href="sellsword.html">Sellsword</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="hero">
+    <div class="row">
+      <img src="img/forever-finance.png" alt="Forever Finance">
+      <div>
+        <h1>Forever <em>Finance</em></h1>
+        <p class="lead">Your auction house, as a trading floor. Every item is a stock with a price history, a fair value and a risk. Buy low, sell high, and see what you made.</p>
+      </div>
+    </div>
+    <div class="buttons">
+      <a class="btn primary" href="https://www.curseforge.com/wow/addons/forever-finance">Install from CurseForge</a>
+      <a class="btn buy" href="#price-history">Get price history <span class="small">free helper</span></a>
+    </div>
+  </div>
+
+  <section>
+    <h2>One screen, the whole market</h2>
+    <p class="sub">Open the auction house and the trading terminal opens with it. Everything is in one window: no hunting through pop-ups.</p>
+    <div class="features">
+      <div class="feature"><b>Trade</b><span>Search any item, see its daily price chart, the numbers that matter, and the live auctions next to it. Buy straight from the order panel.</span></div>
+      <div class="feature"><b>Deals</b><span>Items selling below their normal price, with estimated profit, risk and reward/risk. Plus vendor flips and big undercuts.</span></div>
+      <div class="feature"><b>Portfolio</b><span>What you invested in, what it is worth today, open and realised profit, and your winning trades.</span></div>
+      <div class="feature"><b>Sell</b><span>Your bags with today's value, one-click posting, your auctions with Undercut and Sold flags, and cancelling.</span></div>
+      <div class="feature"><b>Watchlist &amp; movers</b><span>Star the items you follow. A ticker shows the biggest price moves of the day.</span></div>
+      <div class="feature"><b>No Auctionator needed</b><span>It searches, buys and sells on its own. The game's own auction house is one click away.</span></div>
+    </div>
+  </section>
+
+  <section id="price-history">
+    <h2>Get up to 90 days of price history</h2>
+    <p class="sub">A game add-on cannot use the internet, so a new install starts with no history. The free price helper fills it in for your own auction house in about two minutes, and you can run it again whenever you like to fill the days you did not scan.</p>
+
+    <div class="download">
+      <div class="text">
+        <h3>Forever Finance price helper</h3>
+        <p>For Windows and Mac. Two small script files you can open and read; nothing is installed.</p>
+      </div>
+      <a class="btn buy" href="downloads/ForeverFinance-PriceHelper.zip" download>Download the price helper <span class="small">16 KB</span></a>
+    </div>
+
+    <div class="steps" style="margin-top: 22px;">
+      <div class="step">
+        <h3>Install Forever Finance and log in once</h3>
+        <p>Install it from CurseForge and log in with your character. Forever Finance notes which auction house you trade on, so the helper knows what to fetch.</p>
+      </div>
+      <div class="step">
+        <h3>Unzip the helper into the history folder</h3>
+        <p>Put the files in <span class="path">World of Warcraft\_forever_\Interface\AddOns\ForeverFinance_History</span> (the folder comes with Forever Finance).<br>
+        <b>Windows:</b> before unzipping, right-click the zip &gt; <i>Properties</i> &gt; tick <i>Unblock</i> &gt; OK.</p>
+      </div>
+      <div class="step">
+        <h3>Double-click "Update Prices"</h3>
+        <p><span class="path">Update Prices.cmd</span> on Windows, <span class="path">Update Prices.command</span> on Mac. It finds your auction house by itself and tells you how many days of prices it fetched.</p>
+      </div>
+      <div class="step">
+        <h3>Type /reload in the game</h3>
+        <p>Forever Finance adds the history and tells you in chat. The Data tab in the terminal shows how far back your history goes.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Questions</h2>
+    <details>
+      <summary>What exactly does the helper do?</summary>
+      <p>It reads one line Forever Finance saved for it (your region, realm type and faction), downloads the public daily prices of that one auction house from Umbral Market, and writes them into one file, <span class="path">History.lua</span>, in the same folder. Nothing else: it changes no settings and installs nothing.</p>
+    </details>
+    <details>
+      <summary>Windows says it protected my PC, or the file does not run</summary>
+      <p>Windows marks files downloaded from the internet. Right-click the zip &gt; <i>Properties</i> &gt; tick <i>Unblock</i> &gt; OK, then unzip it again. If SmartScreen still appears, click <i>More info</i> &gt; <i>Run anyway</i>.</p>
+    </details>
+    <details>
+      <summary>Mac says it cannot open "Update Prices.command"</summary>
+      <p>Open <i>System Settings &gt; Privacy &amp; Security</i> and click <i>Open Anyway</i> next to the message. Or open Terminal, type <code>bash </code> (with a space), drag the file into the window and press Enter.</p>
+    </details>
+    <details>
+      <summary>How often should I run it?</summary>
+      <p>Whenever you like; once a week is plenty. It fetches at most once an hour, and if your history is already fresh it simply says so.</p>
+    </details>
+    <details>
+      <summary>Will an update from CurseForge delete my history?</summary>
+      <p>No. Once imported, your price history lives in the game's saved data, not in the add-on folder. An update can empty the helper's file; run the helper again if you want to fill new days.</p>
+    </details>
+    <details>
+      <summary>Is buying automatic?</summary>
+      <p>No. Every purchase, post and cancel is your own click, as the game requires. Goods sold by quantity show the exact price before anything is bought.</p>
+    </details>
+  </section>
+
+  <p class="note">Price history: <a href="https://umbralmarket.com/forever">Data by Umbral Market</a>. Commands in the game: <code>/ff</code> opens the terminal, <code>/ff deals</code>, <code>/ff portfolio</code>, <code>/ff sell</code>, <code>/ff data</code>, <code>/ff scan</code>.</p>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Forever Add-ons</span>
+    <span>Price data: <a href="https://umbralmarket.com/forever">Data by Umbral Market</a></span>
+    <span>Not made by or affiliated with Blizzard Entertainment.</span>
+  </div>
+</footer>
+</body>
+</html>
